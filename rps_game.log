@@ -1,0 +1,20 @@
+2026-02-22 01:29:29,123 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\ALQAMA\\PycharmProjects\\PythonProject10\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-02-22 01:29:29,123 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\ALQAMA\PycharmProjects\PythonProject10\.venv\Lib\site-packages\comtypes\gen'
+2026-02-22 01:30:15,297 - __main__ - INFO - Created new profile for alkama
+2026-02-22 01:30:50,332 - __main__ - INFO - Voice engine stopped
+2026-02-22 01:35:48,325 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\ALQAMA\\PycharmProjects\\PythonProject10\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-02-22 01:35:48,330 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\ALQAMA\PycharmProjects\PythonProject10\.venv\Lib\site-packages\comtypes\gen'
+2026-02-22 01:36:48,201 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\ALQAMA\\PycharmProjects\\PythonProject10\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-02-22 01:36:48,203 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\ALQAMA\PycharmProjects\PythonProject10\.venv\Lib\site-packages\comtypes\gen'
+2026-02-22 01:37:31,989 - __main__ - INFO - Created new profile for A L
+2026-02-22 01:37:39,350 - __main__ - INFO - Round 1: Player=rock, Computer=paper, Result=lose
+2026-02-22 01:37:39,350 - __main__.ProfessionalAIPredictor - ERROR - Error recording move: 'after_lose'
+2026-02-22 01:37:39,372 - __main__ - ERROR - Speech error: run loop already started
+2026-02-22 01:38:35,866 - __main__ - INFO - Speech recognition library loaded
+2026-02-22 01:38:35,868 - __main__ - INFO - Text-to-speech library loaded
+2026-02-22 15:59:17,800 - __main__ - INFO - Speech recognition library loaded
+2026-02-22 15:59:17,804 - __main__ - INFO - Text-to-speech library loaded
+2026-02-22 15:59:55,494 - __main__ - INFO - Speech recognition library loaded
+2026-02-22 15:59:55,499 - __main__ - INFO - Text-to-speech library loaded
+2026-02-22 21:10:08,480 - __main__ - INFO - Speech recognition library loaded
+2026-02-22 21:10:08,488 - __main__ - INFO - Text-to-speech library loaded

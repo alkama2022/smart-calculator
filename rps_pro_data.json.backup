@@ -1,0 +1,17 @@
+{
+  "alkama": {
+    "player_name": "alkama",
+    "wins": 0,
+    "losses": 0,
+    "ties": 0,
+    "game_history": [],
+    "session_start": "2026-02-22T01:30:15.297012",
+    "last_played": null,
+    "ai_advice_stats": {
+      "given": 1,
+      "followed": 0,
+      "ignored": 0,
+      "correct": 0
+    }
+  }
+}

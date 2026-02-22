@@ -1,0 +1,25 @@
+{
+  "alkama umar liman": {
+    "name": "Alkama Umar Liman",
+    "wins": 0,
+    "losses": 1,
+    "ties": 1,
+    "last_played": "2026-02-22T01:12:48.642461",
+    "history": [
+      {
+        "timestamp": "2026-02-22T01:12:16.586186",
+        "player": "rock",
+        "computer": "paper",
+        "result": "lose",
+        "followed_ai": false
+      },
+      {
+        "timestamp": "2026-02-22T01:12:48.641490",
+        "player": "rock",
+        "computer": "rock",
+        "result": "tie",
+        "followed_ai": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "alkama umar liman": {
+    "player_name": "Alkama Umar Liman",
+    "wins": 6,
+    "losses": 0,
+    "ties": 4,
+    "join_date": "2026-02-22T00:50:39.610318",
+    "last_played": "2026-02-22T21:06:21.909611",
+    "favorite_choice": "rock",
+    "win_streak": 6,
+    "current_streak": 6,
+    "game_history": [
+      {
+        "timestamp": "2026-02-22T00:50:50.125584",
+        "player_choice": "rock",
+        "player_emoji": "\ud83e\udea8",
+        "computer_choice": "scissors",
+        "computer_emoji": "\u2702\ufe0f",
+        "result": "win",
+        "result_emoji": "\ud83c\udf89"
+      },
+      {
+        "timestamp": "2026-02-22T00:51:04.302274",
+        "player_choice": "scissors",
+        "player_emoji": "\u2702\ufe0f",
+        "computer_choice": "paper",
+        "computer_emoji": "\ud83d\udcc4",
+        "result": "win",
+        "result_emoji": "\ud83c\udf89"
+      },
+      {
+        "timestamp": "2026-02-22T00:51:23.196188",
+        "player_choice": "paper",
+        "player_emoji": "\ud83d\udcc4",
+        "computer_choice": "paper",
+        "computer_emoji": "\ud83d\udcc4",
+        "result": "tie",
+        "result_emoji": "\ud83e\udd1d"
+      },
+      {
+        "timestamp": "2026-02-22T01:00:46.047802",
+        "player_choice": "rock",
+        "player_emoji": "\ud83e\udea8",
+        "computer_choice": "rock",
+        "computer_emoji": "\ud83e\udea8",
+        "result": "tie",
+        "result_emoji": "\ud83e\udd1d",
+        "followed_ai": false
+      },
+      {
+        "timestamp": "2026-02-22T01:07:02.180009",
+        "player_choice": "rock",
+        "player_emoji": "\ud83e\udea8",
+        "computer_choice": "rock",
+        "computer_emoji": "\ud83e\udea8",
+        "result": "tie",
+        "result_emoji": "\ud83e\udd1d",
+        "followed_ai": false
+      },
+      {
+        "timestamp": "2026-02-22T21:05:05.159982",
+        "player_choice": "rock",
+        "player_emoji": "\ud83e\udea8",
+        "computer_choice": "rock",
+        "computer_emoji": "\ud83e\udea8",
+        "result": "tie",
+        "result_emoji": "\ud83e\udd1d"
+      },
+      {
+        "timestamp": "2026-02-22T21:05:21.852495",
+        "player_choice": "rock",
+        "player_emoji": "\ud83e\udea8",
+        "computer_choice": "scissors",
+        "computer_emoji": "\u2702\ufe0f",
+        "result": "win",
+        "result_emoji": "\ud83c\udf89"
+      },
+      {
+        "timestamp": "2026-02-22T21:05:43.174154",
+        "player_choice": "rock",
+        "player_emoji": "\ud83e\udea8",
+        "computer_choice": "scissors",
+        "computer_emoji": "\u2702\ufe0f",
+        "result": "win",
+        "result_emoji": "\ud83c\udf89"
+      },
+      {
+        "timestamp": "2026-02-22T21:05:59.220004",
+        "player_choice": "rock",
+        "player_emoji": "\ud83e\udea8",
+        "computer_choice": "scissors",
+        "computer_emoji": "\u2702\ufe0f",
+        "result": "win",
+        "result_emoji": "\ud83c\udf89"
+      },
+      {
+        "timestamp": "2026-02-22T21:06:21.909621",
+        "player_choice": "rock",
+        "player_emoji": "\ud83e\udea8",
+        "computer_choice": "scissors",
+        "computer_emoji": "\u2702\ufe0f",
+        "result": "win",
+        "result_emoji": "\ud83c\udf89"
+      }
+    ]
+  },
+  "alqama umar liman": {
+    "player_name": "Alqama Umar Liman",
+    "wins": 0,
+    "losses": 0,
+    "ties": 1,
+    "join_date": "2026-02-22T15:58:05.059873",
+    "last_played": "2026-02-22T21:09:27.258660",
+    "favorite_choice": null,
+    "win_streak": 0,
+    "current_streak": 0,
+    "game_history": [
+      {
+        "timestamp": "2026-02-22T21:09:27.258666",
+        "player_choice": "rock",
+        "player_emoji": "\ud83e\udea8",
+        "computer_choice": "rock",
+        "computer_emoji": "\ud83e\udea8",
+        "result": "tie",
+        "result_emoji": "\ud83e\udd1d",
+        "followed_ai": false
+      }
+    ],
+    "ai_advice_followed": 0,
+    "ai_advice_ignored": 1
+  },
+  "yes": {
+    "player_name": "yes",
+    "wins": 4,
+    "losses": 3,
+    "ties": 3,
+    "join_date": "2026-02-22T21:12:37.875321",
+    "last_played": "2026-02-22T21:14:16.247279",
+    "favorite_choice": "rock",
+    "win_streak": 2,
+    "current_streak": 2,
+    "game_history": [
+      {
+        "timestamp": "2026-02-22T21:12:47.345194",
+        "player_choice": "rock",
+        "player_emoji": "\ud83e\udea8",
+        "computer_choice": "rock",
+        "computer_emoji": "\ud83e\udea8",
+        "result": "tie",
+        "result_emoji": "\ud83e\udd1d"
+      },
+      {
+        "timestamp": "2026-02-22T21:12:57.608771",
+        "player_choice": "rock",
+        "player_emoji": "\ud83e\udea8",
+        "computer_choice": "rock",
+        "computer_emoji": "\ud83e\udea8",
+        "result": "tie",
+        "result_emoji": "\ud83e\udd1d"
+      },
+      {
+        "timestamp": "2026-02-22T21:13:05.559357",
+        "player_choice": "rock",
+        "player_emoji": "\ud83e\udea8",
+        "computer_choice": "scissors",
+        "computer_emoji": "\u2702\ufe0f",
+        "result": "win",
+        "result_emoji": "\ud83c\udf89"
+      },
+      {
+        "timestamp": "2026-02-22T21:13:13.640122",
+        "player_choice": "rock",
+        "player_emoji": "\ud83e\udea8",
+        "computer_choice": "rock",
+        "computer_emoji": "\ud83e\udea8",
+        "result": "tie",
+        "result_emoji": "\ud83e\udd1d"
+      },
+      {
+        "timestamp": "2026-02-22T21:13:22.108146",
+        "player_choice": "rock",
+        "player_emoji": "\ud83e\udea8",
+        "computer_choice": "paper",
+        "computer_emoji": "\ud83d\udcc4",
+        "result": "lose",
+        "result_emoji": "\ud83d\ude22"
+      },
+      {
+        "timestamp": "2026-02-22T21:13:37.054899",
+        "player_choice": "rock",
+        "player_emoji": "\ud83e\udea8",
+        "computer_choice": "paper",
+        "computer_emoji": "\ud83d\udcc4",
+        "result": "lose",
+        "result_emoji": "\ud83d\ude22"
+      },
+      {
+        "timestamp": "2026-02-22T21:13:44.937243",
+        "player_choice": "rock",
+        "player_emoji": "\ud83e\udea8",
+        "computer_choice": "scissors",
+        "computer_emoji": "\u2702\ufe0f",
+        "result": "win",
+        "result_emoji": "\ud83c\udf89"
+      },
+      {
+        "timestamp": "2026-02-22T21:13:53.550736",
+        "player_choice": "rock",
+        "player_emoji": "\ud83e\udea8",
+        "computer_choice": "paper",
+        "computer_emoji": "\ud83d\udcc4",
+        "result": "lose",
+        "result_emoji": "\ud83d\ude22"
+      },
+      {
+        "timestamp": "2026-02-22T21:14:03.537161",
+        "player_choice": "rock",
+        "player_emoji": "\ud83e\udea8",
+        "computer_choice": "scissors",
+        "computer_emoji": "\u2702\ufe0f",
+        "result": "win",
+        "result_emoji": "\ud83c\udf89"
+      },
+      {
+        "timestamp": "2026-02-22T21:14:16.247284",
+        "player_choice": "rock",
+        "player_emoji": "\ud83e\udea8",
+        "computer_choice": "scissors",
+        "computer_emoji": "\u2702\ufe0f",
+        "result": "win",
+        "result_emoji": "\ud83c\udf89"
+      }
+    ]
+  }
+}

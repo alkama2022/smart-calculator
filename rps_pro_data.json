@@ -1,0 +1,43 @@
+{
+  "alkama": {
+    "player_name": "alkama",
+    "wins": 0,
+    "losses": 0,
+    "ties": 0,
+    "game_history": [],
+    "session_start": "2026-02-22T01:30:15.297012",
+    "last_played": null,
+    "ai_advice_stats": {
+      "given": 1,
+      "followed": 0,
+      "ignored": 0,
+      "correct": 0
+    }
+  },
+  "a l": {
+    "player_name": "A L",
+    "wins": 0,
+    "losses": 1,
+    "ties": 0,
+    "game_history": [
+      {
+        "round": 1,
+        "timestamp": "2026-02-22T01:37:39.350446",
+        "player_choice": "rock",
+        "computer_choice": "paper",
+        "result": "lose",
+        "followed_ai": false,
+        "ai_correct": false,
+        "session_time": 7
+      }
+    ],
+    "session_start": "2026-02-22T01:37:31.989034",
+    "last_played": "2026-02-22T01:37:39.350446",
+    "ai_advice_stats": {
+      "given": 1,
+      "followed": 0,
+      "ignored": 1,
+      "correct": 0
+    }
+  }
+}
