@@ -6,27 +6,6 @@
     "ties": 2,
     "total_games": 4,
     "win_percentage": 25.0,
-    "game_history": [
-      {
-        "player_choice": "rock",
-        "computer_choice": "rock",
-        "result": "tie"
-      },
-      {
-        "player_choice": "rock",
-        "computer_choice": "paper",
-        "result": "lose"
-      },
-      {
-        "player_choice": "rock",
-        "computer_choice": "scissors",
-        "result": "win"
-      },
-      {
-        "player_choice": "rock",
-        "computer_choice": "rock",
-        "result": "tie"
-      }
-    ]
+    "game_history": []
   }
 }
